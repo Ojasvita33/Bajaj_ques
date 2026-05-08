@@ -13,6 +13,8 @@ public class PalindromeNumber {
         return x == revertedNumber || x == revertedNumber / 10;
     }
     public static void main(String[] args) {
+        int number = 121;
+        System.out.println(isPalindrome(number));
     }
 
 }

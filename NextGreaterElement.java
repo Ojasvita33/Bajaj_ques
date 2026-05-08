@@ -19,6 +19,13 @@ public class NextGreaterElement {
         return res;
     }
     public static void main(String[] args) {
+        int[] nums1 = {4, 1, 2};
+        int[] nums2 = {1, 3, 4, 2};
+        int[] result = nextGreaterElement(nums1, nums2);
+        System.out.print("Next greater elements: ");
+        for (int num : result) {
+            System.out.print(num + " ");
+        }
     }
 
 }

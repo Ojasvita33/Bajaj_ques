@@ -1,5 +1,5 @@
 public class LinkedListCycleII {
-    class ListNode {
+    static class ListNode {
         int val;
         ListNode next;
         ListNode(int x) {
@@ -28,9 +28,9 @@ public class LinkedListCycleII {
         return slow;
     }
     public static void main(String[] args) {
-            ListNode head = new LinkedListCycleII().new ListNode(1);
-            ListNode second = new LinkedListCycleII().new ListNode(2);
-            ListNode third = new LinkedListCycleII().new ListNode(3);
+            ListNode head = new ListNode(1);
+            ListNode second = new ListNode(2);
+            ListNode third = new ListNode(3);
             head.next = second;
             second.next = third;
             third.next = second; 

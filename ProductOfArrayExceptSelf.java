@@ -16,6 +16,12 @@ public class ProductOfArrayExceptSelf {
         return answer;
     }
     public static void main(String[] args) {
+        int[] nums = {1, 2, 3, 4};
+        int[] result = productExceptSelf(nums);
+        System.out.print("Product of array except self: ");
+        for (int num : result) {
+            System.out.print(num + " ");
+        }
     }
 
 }

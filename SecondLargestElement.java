@@ -19,6 +19,8 @@ public class SecondLargestElement {
         return second == Integer.MIN_VALUE ? -1 : second;
     }
     public static void main(String[] args) {
+        int[] arr = {3, 1, 4, 1, 5};
+        System.out.println(getSecondLargest(arr));
     }
 
 }

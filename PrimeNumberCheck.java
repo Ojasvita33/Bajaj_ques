@@ -13,6 +13,12 @@ public class PrimeNumberCheck {
         return true;
     }
     public static void main(String[] args) {
+        int number = 29;
+        if (isPrime(number)) {
+            System.out.println(number + " is a prime number.");
+        } else {
+            System.out.println(number + " is not a prime number.");
+        }
     }
 
 }

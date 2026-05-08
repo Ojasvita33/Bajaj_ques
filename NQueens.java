@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class NQueens {
-    public List<List<String>> solveNQueens(int n) {
+    public static List<List<String>> solveNQueens(int n) {
         char[][] board = new char[n][n];
         for(int i = 0; i < n; i++)
             for(int j = 0; j < n; j++)
@@ -36,7 +36,7 @@ public class NQueens {
         return true;
     }
     
-    private List<String> construct(char[][] board) {
+    private static List<String> construct(char[][] board) {
         List<String> res = new ArrayList<String>();
         for(int i = 0; i < board.length; i++) {
             String s = new String(board[i]);
@@ -45,6 +45,15 @@ public class NQueens {
         return res;
     }
     public static void main(String[] args) {
+        int n = 4;
+        List<List<String>> result = solveNQueens(n);
+        System.out.println("Solutions for " + n + "-Queens:");
+        for (List<String> solution : result) {
+            for (String row : solution) {
+                System.out.println(row);
+            }
+            System.out.println();
+        }
     }
 
 }

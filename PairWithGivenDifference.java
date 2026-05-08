@@ -16,6 +16,9 @@ public class PairWithGivenDifference {
         return false;
     }
     public static void main(String[] args) {
+        int[] arr = {1, 5, 3, 4, 2};
+        int n = 3;
+        System.out.println(findPair(arr, arr.length, n));
     }
 
 }

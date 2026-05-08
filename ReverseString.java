@@ -11,6 +11,12 @@ public class ReverseString {
         }
     }
     public static void main(String[] args) {
+        char[] s = {'h', 'e', 'l', 'l', 'o'};
+        reverseString(s);
+        System.out.print("Reversed string: ");
+        for (char c : s) {
+            System.out.print(c + " ");
+        }
     }
 
 }

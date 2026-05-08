@@ -1,7 +1,8 @@
 public class NQueensII {
-    int count = 0;
+    static int count = 0;
     
     public static int totalNQueens(int n) {
+        count = 0;
         boolean[] cols = new boolean[n];     
         boolean[] d1 = new boolean[2 * n];   
         boolean[] d2 = new boolean[2 * n];   
@@ -23,6 +24,8 @@ public class NQueensII {
         }
     }
     public static void main(String[] args) {
+        int n = 4;
+        System.out.println(totalNQueens(n));
     }
 
 }

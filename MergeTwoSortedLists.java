@@ -1,5 +1,5 @@
 public class MergeTwoSortedLists {
-    public class ListNode {
+    public static class ListNode {
         int val;
         ListNode next;
         ListNode() {}
@@ -26,13 +26,13 @@ public class MergeTwoSortedLists {
         return dummy.next;
     }
     public static void main(String[] args) {
-        ListNode list1 = new MergeTwoSortedLists().new ListNode(1);
-        list1.next = new MergeTwoSortedLists().new ListNode(2);
-        list1.next.next = new MergeTwoSortedLists().new ListNode(4);
+        ListNode list1 = new ListNode(1);
+        list1.next = new ListNode(2);
+        list1.next.next = new ListNode(4);
 
-        ListNode list2 = new MergeTwoSortedLists().new ListNode(1);
-        list2.next = new MergeTwoSortedLists().new ListNode(3);
-        list2.next.next = new MergeTwoSortedLists().new ListNode(4);
+        ListNode list2 = new ListNode(1);
+        list2.next = new ListNode(3);
+        list2.next.next = new ListNode(4);
 
         ListNode mergedList = mergeTwoLists(list1, list2);
         

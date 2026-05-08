@@ -11,6 +11,13 @@ public class RemoveDuplicatesFromArray {
         return i + 1;
     }
     public static void main(String[] args) {
+        int[] nums = {1, 1, 2, 2, 3};
+        int newLength = removeDuplicates(nums);
+        System.out.println("New length: " + newLength);
+        System.out.print("Array after removing duplicates: ");
+        for (int i = 0; i < newLength; i++) {
+            System.out.print(nums[i] + " ");
+        }
     }
 
 }

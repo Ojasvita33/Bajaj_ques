@@ -12,6 +12,8 @@ public class RemoveAdjacentDuplicates {
         return sb.toString();
     }
     public static void main(String[] args) {
+        String input = "abbaca";
+        System.out.println(removeDuplicates(input));
     }
 
 }

@@ -24,6 +24,13 @@ public class TopKFrequentElements {
         return top;
     }
     public static void main(String[] args) {
+        int[] nums = {1, 1, 1, 2, 2, 3};
+        int k = 2;
+        int[] result = topKFrequent(nums, k);
+        System.out.print("Top " + k + " frequent elements: ");
+        for (int num : result) {
+            System.out.print(num + " ");
+        }
     }
 
 }
